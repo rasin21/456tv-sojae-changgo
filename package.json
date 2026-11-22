@@ -1,0 +1,9 @@
+{
+  "name": "456tv-capcut",
+  "productName": "456tv 소재창고",
+  "version": "1.2.0",
+  "description": "캡컷 옆에 띄워 쓰는 무료 소재(영상·이미지·아이콘·효과음) 검색 · 끌어놓기 도구",
+  "main": "main.js",
+  "private": true,
+  "author": "456tv"
+}

@@ -1,0 +1,95 @@
+/* 456tv - 브랜드 톤 (검정 · 네이버 그린 · 형광 핑크). style.css 뒤에 읽는다 */
+:root{
+  --bg:#0f0f0f;
+  --bg-2:#181818;
+  --bg-3:#222222;
+  --bg-hover:#323236;
+  --line:#353539;
+  --line-2:#46464b;
+  --accent:#03c75a;        /* 네이버 그린 */
+  --pink:#ff2e9a;          /* 456tv 로고 핑크 */
+  --accent-dim:#028a3f;
+}
+
+body{
+  font-family:"Malgun Gothic","맑은 고딕",-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Segoe UI",sans-serif;
+}
+
+/* 탭바 오른쪽 도구 (📌 항상 위 · 캡컷 열기) */
+#tabbar{ align-items:stretch; }
+.tab{ padding:9px 9px; flex:1 1 auto; }
+@media (max-width:480px){ .tab{ padding:9px 6px; } }
+.tab-tools{ margin-left:auto; display:flex; align-items:center; gap:4px; padding:0 6px; flex:0 0 auto; }
+.tab-tools .tool{
+  background:transparent; border:1px solid var(--line); border-radius:4px;
+  color:var(--text-dim); padding:3px 8px; cursor:pointer; font-size:11px; line-height:1.4;
+}
+.tab-tools .tool:hover{ background:var(--bg-hover); color:var(--text); }
+.tab-tools .tool.pin{ filter:grayscale(1); opacity:.7; }
+.tab-tools .tool.pin.on{ filter:none; opacity:1; border-color:var(--accent); background:#03c75a22; }
+
+/* 첫 화면 안내 */
+#guide{
+  display:none; position:relative;
+  margin:8px 10px 0; padding:8px 30px 8px 10px;
+  background:#03c75a14; border:1px solid #03c75a55; border-radius:6px;
+  color:var(--text); font-size:11.5px; line-height:1.6;
+}
+#guide .g-sub{ display:block; color:var(--text-dim); font-size:11px; }
+#guide .g-close{
+  position:absolute; top:4px; right:4px; background:transparent; border:0;
+  color:var(--text-dim); cursor:pointer; font-size:12px; padding:2px 6px;
+}
+#guide .g-close:hover{ color:var(--text); }
+
+/* 여러 장 고르기 */
+.card.picked{ outline:2px dashed var(--accent); outline-offset:-2px; }
+.card.picked.sel{ outline-style:solid; }
+.card.picked .thumb::before{
+  content:"✓"; position:absolute; top:4px; left:4px; z-index:3;
+  width:18px; height:18px; border-radius:50%; background:var(--accent); color:#00220f;
+  font-size:11px; font-weight:700; display:flex; align-items:center; justify-content:center;
+}
+
+/* 받아둔 카드 = 끌어놓기 가능 */
+.card.ready .drag-hint{ background:var(--accent); color:#00220f; }
+.card{ cursor:grab; }
+.card:active{ cursor:grabbing; }
+
+/* 카드 버튼 3개가 좁은 카드에서도 들어가게 */
+.acts{ gap:3px; flex-wrap:wrap; justify-content:flex-end; }
+.acts .btn{ padding:3px 6px; }
+.acts .btn:hover{ color:#00220f; }
+
+/* 효과음 줄: 받아두면 왼쪽에 청록 막대 */
+.sfx-row.ready{ box-shadow:inset 3px 0 0 var(--accent); cursor:grab; }
+
+/* 좁은 창에서도 버튼 글자가 잘리지 않게 */
+.searchbar .row > .btn{ flex:0 0 auto; white-space:nowrap; padding-left:8px; padding-right:8px; }
+.searchbar .row > .btn.grow{ flex:1 1 auto; }
+.folder-path{ min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+
+/* 내 파일: 한꺼번에 끌어놓기 버튼 (div 이지만 버튼처럼) */
+.drag-all{ text-align:center; cursor:grab; user-select:none; }
+.drag-all:active{ cursor:grabbing; }
+
+/* 설정: 캡컷에 넣는 법 */
+.howto-list{ margin:4px 0 0; padding-left:20px; line-height:1.8; color:var(--text); }
+.howto-list li{ margin-bottom:2px; }
+.howto-list b{ color:var(--accent); font-weight:600; }
+
+/* 상태바 오른쪽 브랜드 표시 */
+#status-ver{ color:var(--pink); font-weight:800; letter-spacing:.3px; }
+#status-ver small{ color:var(--text-faint); font-weight:400; margin-left:4px; }
+.section .row > .btn{ flex:0 0 auto; white-space:nowrap; }
+
+/* 설정 탭은 톱니 아이콘 하나로 (탭이 8개라 자리를 아낀다) */
+.tab.settings{ flex:0 0 auto; font-size:14px; padding-left:10px; padding-right:10px; }
+
+/* 아이콘 탭: 투명 배경이 보이게 체크무늬 + 여백 */
+.icon-grid .card .thumb{ padding:12%; }
+.icon-grid .card .thumb img{ object-fit:contain; }
+input.color-pick{ flex:0 0 34px; width:34px; height:28px; padding:0 2px; border:1px solid var(--line); border-radius:4px; background:var(--bg-2); cursor:pointer; }
+
+/* KLIPY 표기 */
+.giphy-mark.klipy{ background:#1b1b1b; border:1px solid var(--line-2); color:#fff; }

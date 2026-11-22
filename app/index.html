@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'self' 'unsafe-inline' data: blob: file: https:; script-src 'self' 'unsafe-inline' file:; img-src 'self' data: blob: https: file:; media-src 'self' data: blob: https: file:;">
+<title>456tv 소재창고</title>
+<link rel="stylesheet" href="css/loader.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/capcut.css">
+</head>
+<body>
+<div id="app">
+  <nav id="tabbar"></nav>
+  <div id="guide"></div>
+  <main id="views"></main>
+  <footer id="statusbar">
+    <span class="dot" id="status-dot"></span>
+    <span class="msg" id="status-msg">시작하는 중…</span>
+    <span id="status-ver"></span>
+  </footer>
+</div>
+
+<div id="toast"></div>
+
+<!-- 기능 파일을 순서대로 읽는다 -->
+<script src="js/boot.js"></script>
+<script src="js/core.js"></script>
+<script src="js/platform.js"></script>
+<script src="js/settings.js"></script>
+<script src="js/net.js"></script>
+<script src="js/download.js"></script>
+<script src="js/cache.js"></script>
+<script src="js/host.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/audio-level.js"></script>
+<script src="js/capcut.js"></script>
+<script src="js/shortcuts.js"></script>
+<script src="js/grid.js"></script>
+<script src="js/api/pexels.js"></script>
+<script src="js/api/pixabay.js"></script>
+<script src="js/api/giphy.js"></script>
+<script src="js/api/coverr.js"></script>
+<script src="js/api/klipy.js"></script>
+<script src="js/api/openverse.js"></script>
+<script src="js/api/iconify.js"></script>
+<script src="js/api/freesound.js"></script>
+<script src="js/sfx-dictionary.js"></script>
+<script src="js/media-tab.js"></script>
+<script src="js/giphy-tab.js"></script>
+<script src="js/sfx-tab.js"></script>
+<script src="js/files-tab.js"></script>
+<script src="js/icon-tab.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
