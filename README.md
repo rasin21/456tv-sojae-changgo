@@ -7,7 +7,7 @@
 - 자세한 사용법: [사용설명서.html](사용설명서.html)
 
 ## 설치
-[Releases](../../releases)에서 `456tv-소재창고-설치-1.2.0.exe`를 받아 실행합니다. 코드 서명이 없어 "Windows의 PC 보호" 창이 뜨면 **추가 정보 → 실행**을 누릅니다.
+[Releases](../../releases)에서 `456tv-sojae-changgo-setup-1.2.0.exe`(456tv 소재창고 설치 파일)를 받아 실행합니다. 코드 서명이 없어 "Windows의 PC 보호" 창이 뜨면 **추가 정보 → 실행**을 누릅니다.
 
 ## API 키
 Pexels·Pixabay·Freesound·Coverr는 각자 발급받은 무료 키를 앱의 ⚙ 설정에 넣어 씁니다. 키는 그 PC의 `%APPDATA%\456tv\settings.json`에만 저장되고, 이 저장소와 설치 파일에는 들어 있지 않습니다.
